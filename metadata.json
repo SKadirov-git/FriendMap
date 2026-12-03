@@ -1,0 +1,6 @@
+{
+  "name": "FriendMap",
+  "description": "Find Your People. Feel Closer. Developed by S&S Games, created by Subhon and Sayod.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
